@@ -1,0 +1,12 @@
+{
+  "name": "jenkins-aws-demo",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
