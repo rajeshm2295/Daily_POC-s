@@ -5,7 +5,7 @@ const PORT = process.env.PORT || 3000;
 app.get('/', (req, res) => {
   res.json({
     status: 'healthy',
-    message: 'Auto-deployed via GitHub Webhook!"',
+    message: "Auto-deployed via GitHub Webhook!",
     timestamp: new Date().toISOString()
   });
 });
